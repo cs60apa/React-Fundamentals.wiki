@@ -1,4 +1,11 @@
 Welcome to the Content-Management-Hub wiki!
+
+# Tech Stack
+1. Javascript
+1. Tailwind CSS
+1. reactjs
+1. Nextjs
+
 # Tools 
 1. Vscode
 1. Nodejs Latest V 18
