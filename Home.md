@@ -1,0 +1,24 @@
+Welcome to the Content-Management-Hub wiki!
+# Tools 
+1. Vscode
+1. Nodejs Latest V 18
+1. Git & GitHub
+
+# Third parties libraries
+1. heroicons
+1. react icons
+1. material ui icons
+
+# Vscode extension
+1. Prettier code formatter
+1. ES7 react redux graphql code snippets
+1. Eslint
+1. Spell check
+
+# Chrome extensions
+1. pesticides
+1. Fonts used
+1. React developer tool
+
+# #reference
+https://javascript.info
