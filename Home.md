@@ -10,7 +10,7 @@ Welcome to the Content-Management-Hub wiki!
 # Third parties libraries
 1. heroicons
 1. react icons
-1. material ui icons
+
 
 
 # Tools 
@@ -32,10 +32,5 @@ Welcome to the Content-Management-Hub wiki!
 # #reference
 https://javascript.info
 
-# How To start working on the project you need to clone the repository with the following commands
-# steps to follow
-1. clone `git clone https://github.com/cs60apa/Content-Management-Hub.git`
-1. Open cd into the Content Management Hub folder
-1. Then install node modules with `npm install`
-1. After installing the node modules, open your terminal within the folder and run this command `npm run dev`
+You are asked to build exactly features like Javascript.info
  
